@@ -116,3 +116,4 @@ The project documentation describes system functionality for three main user/sys
 - `Final presentation_(Agile Learners).pdf` — final presentation with project overview and prototype walkthrough
 - `Final Projects Diagrams.pptx` — diagram slide deck with system modeling materials
 - `Video_Final presentation_(Agile Learners).mp4` — narrated group presentation; the prototype walkthrough begins at 9:40
+- `original_formats/` — original editable files, including PowerPoint and document versions
